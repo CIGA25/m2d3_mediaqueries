@@ -3,7 +3,7 @@
 Este proyecto corresponde al tercer desafío del **Módulo 2** del bootcamp de **Desarrollo Front-End**. El objetivo central de este ejercicio es aplicar técnicas de diseño web responsivo (Responsive Web Design) mediante el uso de **Media Queries**, asegurando que la interfaz se adapte perfectamente a diferentes tamaños de pantalla utilizando un enfoque **Mobile-First**.
 
 ## 🔗 Revisa aquí
-
+https://ciga25.github.io/m2d3_mediaqueries/
 
 
 ## 🎯 Objetivos del Desafío
